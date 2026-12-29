@@ -1,3 +1,4 @@
+// Reverse the lines of a file, byte-wise: LF split, CR kept, empty stays empty.
 import fs from 'node:fs';
 import path from 'node:path';
 
